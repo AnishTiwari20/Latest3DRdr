@@ -1,0 +1,581 @@
+{
+    "api_version": "1.0",
+    "calculated_parameter_count": 51,
+    "calculated_parameters": [
+        {
+            "calculated_value": 25.02901546524033,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "gps_component_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 6,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "gps_electrical_power",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 0.07200814754263948,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "gps_internal_power_loss",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 4.167138167976822,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "gps_load_resistance",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 26.293059885814156,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "rdp_component_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 40,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "rdp_electrical_power",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 3.2161373873749604,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "rdp_internal_power_loss",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 0.6281518334716719,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "rdp_load_resistance",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 25.32259646063907,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "spa_component_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 20,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "spa_electrical_power",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 0.801006500957194,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "spa_internal_power_loss",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 1.2515726577456154,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "spa_load_resistance",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 25.35027315742685,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "spl_component_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 38.45245690805624,
+            "fault_type": "overpower",
+            "module": "psu_health_status",
+            "parameter": "spl_electrical_power",
+            "status": "FAULTY"
+        },
+        {
+            "calculated_value": 1.1535737072416874,
+            "fault_type": "high_power_loss",
+            "module": "psu_health_status",
+            "parameter": "spl_internal_power_loss",
+            "status": "DEGRADED"
+        },
+        {
+            "calculated_value": 1.6689434421899412,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "spl_load_resistance",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 25.08060740817352,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "txrx_component_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 12,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "txrx_electrical_power",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 0.20006287377837537,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "txrx_internal_power_loss",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 3.0009431066756305,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "txrx_load_resistance",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 25.18140576050391,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "wgma_component_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 15,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "wgma_electrical_power",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 0.45031836710968437,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "wgma_internal_power_loss",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 1.667845804109942,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "wgma_load_resistance",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 25.125961290551835,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "wgml_component_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 12.5,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "wgml_electrical_power",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 0.31265351532286006,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "wgml_internal_power_loss",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 2.0009824980663042,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "wgml_load_resistance",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 25.051585539420753,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_minus12v_component_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 19.200000000000003,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_minus12v_electrical_power",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 0.12802575150127887,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_minus12v_internal_power_loss",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 7.501508877028058,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_minus12v_load_resistance",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 25.00503714880491,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_minus48v_component_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 24,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_minus48v_electrical_power",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 0.01250024556100424,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_minus48v_internal_power_loss",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 96.00188590851255,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_minus48v_load_resistance",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 25.051585539420753,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_plus12v_component_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 19.200000000000003,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_plus12v_electrical_power",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 0.12802575150127887,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_plus12v_internal_power_loss",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 7.501508877028058,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_plus12v_load_resistance",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 25.00503714880491,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_plus48v_component_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 24,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_plus48v_electrical_power",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 0.01250024556100424,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_plus48v_internal_power_loss",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 96.00188590851255,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_plus48v_load_resistance",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 27.91945089865068,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_plus5v_component_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 60,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_plus5v_electrical_power",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 7.281978181234112,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_plus5v_internal_power_loss",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 0.42141077437697405,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "iff_plus5v_load_resistance",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 15.837147180936425,
+            "fault_type": "normal",
+            "module": "trmc_health_status",
+            "parameter": "actual_vapor_pressure",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 31.67429436187285,
+            "fault_type": "normal",
+            "module": "trmc_health_status",
+            "parameter": "saturation_vapor_pressure",
+            "status": "NORMAL"
+        },
+        {
+            "calculated_value": 0,
+            "fault_type": "normal",
+            "module": "trmc_health_status",
+            "parameter": "supersaturated",
+            "status": "NORMAL"
+        }
+    ],
+    "health_summary": {
+        "degraded_count": 1,
+        "faulty_count": 3,
+        "normal_count": 75
+    },
+    "message_id": "SIM_TIME_45.00",
+    "message_type": "parameter_health_response",
+    "module_health": {
+        "power_supply_status_iff": "NORMAL",
+        "psu_health_status": "FAULTY",
+        "sp_health_status": "NORMAL",
+        "trmc_health_status": "NORMAL",
+        "wgm_health_status": "NORMAL"
+    },
+    "overall_status": "FAULTY",
+    "parameter_count": 28,
+    "parameters": [
+        {
+            "current_value": 1.6,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "psc_12v_curr_sts",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 12,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "psc_12v_mon_sts",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 0.5,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "psc_48v_curr_sts",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 48,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "psc_48v_mon_sts",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 12,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "psc_5v_curr_sts",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 5,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "psc_5v_mon_sts",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 1.6,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "psc_minus_12v_curr_sts",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": -12,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "psc_minus_12v_mon_sts",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 0.5,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "psc_minus_48v_curr_sts",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": -48,
+            "fault_type": "normal",
+            "module": "power_supply_status_iff",
+            "parameter": "psc_minus_48v_mon_sts",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 1.2,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "gps_current",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 5,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "gps_voltage",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 8,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "rdp_current",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 5,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "rdp_voltage",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 4,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "spa_current",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 5,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "spa_voltage",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 4.8,
+            "fault_type": "overcurrent",
+            "module": "psu_health_status",
+            "parameter": "spl_current",
+            "status": "FAULTY"
+        },
+        {
+            "current_value": 8.010928522511717,
+            "fault_type": "overvoltage",
+            "module": "psu_health_status",
+            "parameter": "spl_voltage",
+            "status": "FAULTY"
+        },
+        {
+            "current_value": 2,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "txrx_current",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 6,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "txrx_voltage",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 3,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "wgma_current",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 5,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "wgma_voltage",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 2.5,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "wgml_current",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 5,
+            "fault_type": "normal",
+            "module": "psu_health_status",
+            "parameter": "wgml_voltage",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 49.578161060194645,
+            "fault_type": "normal",
+            "module": "sp_health_status",
+            "parameter": "fpga_junction_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 50,
+            "fault_type": "normal",
+            "module": "trmc_health_status",
+            "parameter": "humidity",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 25,
+            "fault_type": "normal",
+            "module": "trmc_health_status",
+            "parameter": "trmc_temperature",
+            "status": "NORMAL"
+        },
+        {
+            "current_value": 40,
+            "fault_type": "normal",
+            "module": "wgm_health_status",
+            "parameter": "temperature",
+            "status": "NORMAL"
+        }
+    ],
+    "scenario_id": "CMS_PROGRESSIVE_FAULT_001",
+    "simulation_time_seconds": 45,
+    "source": "CMS_PHYSICS_SIMULATOR",
+    "timestamp": "2026-12-11T08:11:58Z"
+}

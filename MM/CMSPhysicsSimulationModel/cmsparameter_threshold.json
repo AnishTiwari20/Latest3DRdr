@@ -1,0 +1,338 @@
+{
+  "wgm_health_status": {
+    "fpga_junction_temperature": {
+      "unit": "C",
+      "nominal": 40.0,
+      "min": 0.0,
+      "max": 55.0,
+      "fault_min": -10.0,
+      "fault_max": 70.0,
+      "low_fault_name": "undertemperature",
+      "high_fault_name": "overtemperature"
+    }
+  },
+  "psu_health_status": {
+    "rdp_voltage": {
+      "unit": "V",
+      "polarity": "positive",
+      "nominal": 5.0,
+      "min": 4.5,
+      "max": 5.75,
+      "fault_min": 4.0,
+      "fault_max": 6.25,
+      "low_fault_name": "undervoltage",
+      "high_fault_name": "overvoltage"
+    },
+    "rdp_current": {
+      "unit": "A",
+      "polarity": "positive",
+      "nominal": 8.0,
+      "min": 4.0,
+      "max": 12.0,
+      "fault_min": 2.0,
+      "fault_max": 14.0,
+      "low_fault_name": "undercurrent",
+      "high_fault_name": "overcurrent"
+    },
+    "txrx_voltage": {
+      "unit": "V",
+      "polarity": "positive",
+      "nominal": 6.0,
+      "min": 5.5,
+      "max": 6.5,
+      "fault_min": 5.0,
+      "fault_max": 7.0,
+      "low_fault_name": "undervoltage",
+      "high_fault_name": "overvoltage"
+    },
+    "txrx_current": {
+      "unit": "A",
+      "polarity": "positive",
+      "nominal": 2.0,
+      "min": 1.8,
+      "max": 2.4,
+      "fault_min": 1.2,
+      "fault_max": 3.0,
+      "low_fault_name": "undercurrent",
+      "high_fault_name": "overcurrent"
+    },
+    "spa_voltage": {
+      "unit": "V",
+      "polarity": "positive",
+      "nominal": 5.0,
+      "min": 4.5,
+      "max": 5.5,
+      "fault_min": 4.0,
+      "fault_max": 6.0,
+      "low_fault_name": "undervoltage",
+      "high_fault_name": "overvoltage"
+    },
+    "spa_current": {
+      "unit": "A",
+      "polarity": "positive",
+      "nominal": 4.0,
+      "min": 3.5,
+      "max": 4.5,
+      "fault_min": 2.5,
+      "fault_max": 5.5,
+      "low_fault_name": "undercurrent",
+      "high_fault_name": "overcurrent"
+    },
+    "spl_voltage": {
+      "unit": "V",
+      "polarity": "positive",
+      "nominal": 5.0,
+      "min": 4.5,
+      "max": 5.5,
+      "fault_min": 4.0,
+      "fault_max": 6.0,
+      "low_fault_name": "undervoltage",
+      "high_fault_name": "overvoltage"
+    },
+    "spl_current": {
+      "unit": "A",
+      "polarity": "positive",
+      "nominal": 3.0,
+      "min": 2.5,
+      "max": 3.5,
+      "fault_min": 1.5,
+      "fault_max": 4.5,
+      "low_fault_name": "undercurrent",
+      "high_fault_name": "overcurrent"
+    },
+    "gps_voltage": {
+      "unit": "V",
+      "polarity": "positive",
+      "nominal": 5.0,
+      "min": 4.5,
+      "max": 5.5,
+      "fault_min": 4.0,
+      "fault_max": 6.0,
+      "low_fault_name": "undervoltage",
+      "high_fault_name": "overvoltage"
+    },
+    "gps_current": {
+      "unit": "A",
+      "polarity": "positive",
+      "nominal": 1.2,
+      "min": 1.0,
+      "max": 1.5,
+      "fault_min": 0.5,
+      "fault_max": 2.0,
+      "low_fault_name": "undercurrent",
+      "high_fault_name": "overcurrent"
+    },
+    "wgml_voltage": {
+      "unit": "V",
+      "polarity": "positive",
+      "nominal": 5.0,
+      "min": 4.5,
+      "max": 5.5,
+      "fault_min": 4.0,
+      "fault_max": 6.0,
+      "low_fault_name": "undervoltage",
+      "high_fault_name": "overvoltage"
+    },
+    "wgml_current": {
+      "unit": "A",
+      "polarity": "positive",
+      "nominal": 2.5,
+      "min": 2.0,
+      "max": 3.0,
+      "fault_min": 1.0,
+      "fault_max": 4.0,
+      "low_fault_name": "undercurrent",
+      "high_fault_name": "overcurrent"
+    },
+    "wgma_voltage": {
+      "unit": "V",
+      "polarity": "positive",
+      "nominal": 5.0,
+      "min": 4.5,
+      "max": 5.5,
+      "fault_min": 4.0,
+      "fault_max": 6.0,
+      "low_fault_name": "undervoltage",
+      "high_fault_name": "overvoltage"
+    },
+    "wgma_current": {
+      "unit": "A",
+      "polarity": "positive",
+      "nominal": 3.0,
+      "min": 2.5,
+      "max": 3.5,
+      "fault_min": 1.5,
+      "fault_max": 4.5,
+      "low_fault_name": "undercurrent",
+      "high_fault_name": "overcurrent"
+    }
+  },
+  "trmc_health_status": {
+    "TRMC_temp_humidity": {
+      "trmc_temperature": {
+        "unit": "C",
+        "nominal": 25.0,
+        "min": -10.0,
+        "max": 50.0,
+        "fault_min": -30.0,
+        "fault_max": 60.0,
+        "low_fault_name": "undertemperature",
+        "high_fault_name": "overtemperature"
+      },
+      "humidity": {
+        "unit": "%RH",
+        "nominal": 50.0,
+        "min": 20.0,
+        "max": 75.0,
+        "fault_min": 10.0,
+        "fault_max": 90.0,
+        "low_fault_name": "underhumidity",
+        "high_fault_name": "overhumidity"
+      }
+    }
+  },
+  "power_supply_status_iff": [
+    {
+      "parameter_id": "psc_12v_mon_sts",
+      "description": "12V Supply Voltage Monitoring",
+      "unit": "V",
+      "polarity": "positive",
+      "nominal": 12.0,
+      "min": 11.5,
+      "max": 12.5,
+      "fault_min": 10.5,
+      "fault_max": 13.5,
+      "low_fault_name": "undervoltage",
+      "high_fault_name": "overvoltage"
+    },
+    {
+      "parameter_id": "psc_12v_curr_sts",
+      "description": "12V Supply Current Monitoring",
+      "unit": "A",
+      "polarity": "positive",
+      "nominal": 1.6,
+      "min": 1.0,
+      "max": 2.0,
+      "fault_min": 0.5,
+      "fault_max": 2.5,
+      "low_fault_name": "undercurrent",
+      "high_fault_name": "overcurrent"
+    },
+    {
+      "parameter_id": "psc_minus_12v_mon_sts",
+      "description": "Minus 12V Supply Voltage Monitoring",
+      "unit": "V",
+      "polarity": "negative",
+      "nominal": -12.0,
+      "min": -12.5,
+      "max": -11.5,
+      "fault_min": -13.5,
+      "fault_max": -10.5,
+      "low_fault_name": "overvoltage",
+      "high_fault_name": "undervoltage"
+    },
+    {
+      "parameter_id": "psc_minus_12v_curr_sts",
+      "description": "Minus 12V Supply Current Monitoring",
+      "unit": "A",
+      "polarity": "positive",
+      "nominal": 1.6,
+      "min": 1.0,
+      "max": 2.0,
+      "fault_min": 0.5,
+      "fault_max": 2.5,
+      "low_fault_name": "undercurrent",
+      "high_fault_name": "overcurrent"
+    },
+    {
+      "parameter_id": "psc_48v_mon_sts",
+      "description": "48V Supply Voltage Monitoring",
+      "unit": "V",
+      "polarity": "positive",
+      "nominal": 48.0,
+      "min": 47.0,
+      "max": 49.0,
+      "fault_min": 44.0,
+      "fault_max": 52.0,
+      "low_fault_name": "undervoltage",
+      "high_fault_name": "overvoltage"
+    },
+    {
+      "parameter_id": "psc_48v_curr_sts",
+      "description": "48V Supply Current Monitoring",
+      "unit": "A",
+      "polarity": "positive",
+      "nominal": 0.5,
+      "min": 0.3,
+      "max": 0.6,
+      "fault_min": 0.15,
+      "fault_max": 0.8,
+      "low_fault_name": "undercurrent",
+      "high_fault_name": "overcurrent"
+    },
+    {
+      "parameter_id": "psc_minus_48v_mon_sts",
+      "description": "Minus 48V Supply Voltage Monitoring",
+      "unit": "V",
+      "polarity": "negative",
+      "nominal": -48.0,
+      "min": -48.5,
+      "max": -47.5,
+      "fault_min": -51.5,
+      "fault_max": -44.5,
+      "low_fault_name": "overvoltage",
+      "high_fault_name": "undervoltage"
+    },
+    {
+      "parameter_id": "psc_minus_48v_curr_sts",
+      "description": "Minus 48V Supply Current Monitoring",
+      "unit": "A",
+      "polarity": "positive",
+      "nominal": 0.5,
+      "min": 0.3,
+      "max": 0.6,
+      "fault_min": 0.15,
+      "fault_max": 0.8,
+      "low_fault_name": "undercurrent",
+      "high_fault_name": "overcurrent"
+    },
+    {
+      "parameter_id": "psc_5v_mon_sts",
+      "description": "5V Supply Voltage Monitoring",
+      "unit": "V",
+      "polarity": "positive",
+      "nominal": 5.0,
+      "min": 4.5,
+      "max": 5.5,
+      "fault_min": 4.0,
+      "fault_max": 6.0,
+      "low_fault_name": "undervoltage",
+      "high_fault_name": "overvoltage"
+    },
+    {
+      "parameter_id": "psc_5v_curr_sts",
+      "description": "5V Supply Current Monitoring",
+      "unit": "A",
+      "polarity": "positive",
+      "nominal": 12.0,
+      "min": 8.0,
+      "max": 18.0,
+      "fault_min": 4.0,
+      "fault_max": 22.0,
+      "low_fault_name": "undercurrent",
+      "high_fault_name": "overcurrent"
+    }
+  ],
+  "sp_health_status": {
+    "fpga_junction_temperature": {
+      "unit": "C",
+      "nominal": 45.0,
+      "min": 0.0,
+      "max": 85.0,
+      "fault_min": -20.0,
+      "fault_max": 100.0,
+      "low_fault_name": "undertemperature",
+      "high_fault_name": "overtemperature"
+    }
+  }
+}
